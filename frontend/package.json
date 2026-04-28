@@ -1,0 +1,17 @@
+{
+  "name": "sam3-demo-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "konva": "^9.3.22",
+    "nuxt": "3.12.4",
+    "vue": "^3.4.30",
+    "vue-konva": "^3.0.2"
+  }
+}
+

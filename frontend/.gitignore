@@ -1,0 +1,9 @@
+# Node / Nuxt
+node_modules/
+.nuxt/
+.output/
+.nitro/
+dist/
+.cache/
+.turbo/
+.env

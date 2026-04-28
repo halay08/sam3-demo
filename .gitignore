@@ -1,0 +1,14 @@
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Secrets / local overrides
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
